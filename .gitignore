@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+*.jks
+*.keystore
+
+# Release signing details (passwords). Never commit.
+/keystore.properties
+Claude outputs/
+
+# Kotlin compiler cache and signed release APKs from Android Studio.
+.kotlin/
+/app/release/

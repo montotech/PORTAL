@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Downloaded port APKs, kept in the app's cache until installed. -->
+    <cache-path name="apks" path="apks/" />
+    <!-- Downloads saved to phone storage (the app's own folder there). -->
+    <external-files-path name="apks_phone" path="apks/" />
+    <!-- Downloads saved to an SD card (or to Downloads/PORTAL on shared storage): the SD card's app folder isn't covered by
+         the tags above. Limited to /storage, so the app's private data (/data/...) can never be handed out through this
+         provider. The provider isn't exported, so only the one file handed to the installer is ever shared. -->
+    <root-path name="apks_sd" path="storage/" />
+    <!-- Exported logs (Settings › Debug › Share Logs). -->
+    <cache-path name="logs" path="logs/" />
+</paths>

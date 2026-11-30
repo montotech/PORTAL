@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A port is missing or its details are wrong
+    url: https://www.androidports.games
+    about: That's the catalog, not the app. Use Submit a Port in the app or on androidports.games.
+  - name: Security issue
+    url: mailto:contact@androidports.games
+    about: Please email security issues instead of opening a public issue.

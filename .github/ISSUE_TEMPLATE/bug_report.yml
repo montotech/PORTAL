@@ -1,0 +1,34 @@
+name: Bug report
+description: Something in the PORTAL app doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: AYN Thor, Android 13
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: PORTAL version
+      description: The version of the APK you installed, if you know it.
+  - type: dropdown
+    id: input
+    attributes:
+      label: How were you using it?
+      options: [Controller, Touch, Both]
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Settings › Advanced › Share logs, right after the problem happens. Paste it here or attach the file.
+      render: text

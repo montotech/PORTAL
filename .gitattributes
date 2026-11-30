@@ -1,0 +1,2 @@
+# Left out of the public PORTAL repo (tools/publish-public.ps1 copies with git archive, which skips these).
+tools/publish-public.ps1 export-ignore

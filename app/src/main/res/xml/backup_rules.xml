@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and older. -->
+<full-backup-content>
+    <!-- Your rating IDs (they can change a rating on the site), the game files folder grant and index, download
+         state, and logs stay on this device. Settings, favourites and the library still back up. -->
+    <exclude domain="sharedpref" path="star_ratings.xml" />
+    <exclude domain="sharedpref" path="game_files.xml" />
+    <exclude domain="sharedpref" path="downloads.xml" />
+    <exclude domain="file" path="game-files-index.json" />
+    <exclude domain="file" path="logs/" />
+</full-backup-content>
