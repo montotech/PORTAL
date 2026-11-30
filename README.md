@@ -7,7 +7,8 @@ check community compatibility reports so you know which ports run well on your d
 Designed for handhelds and phones of all sizes & performance, including dual-screen and low-end potato devices too. Enter the latest PORTAL in [here](../../releases/latest), traveler...
 
 > [!NOTE]
-> PORTAL never downloads original game files. It only works with files you already own.
+> PORTAL never downloads original game files. You have to provide your own dawg.
+> Every port page specifies exactly which game files are needed.
 
 ## Screenshots
 
@@ -63,7 +64,7 @@ Device Requirements:
 Download the latest APK from the [Releases](../../releases) page and install it. Portlin the setup wizard will guide you in the first launch.
 
 Found a bug or have an idea? [Open an issue](../../issues). Submit your app log with bug issues: **Settings › Advanced ›
-Share logs**, right after the problem happens. It'll help my clankers squash those bugs.
+Share logs**, right after the problem happens. It'll help my clankers squash those bugs, twin.
 
 Want to build PORTAL yourself, fork it or contribute? See [DEVELOPMENT.md](DEVELOPMENT.md).
 
