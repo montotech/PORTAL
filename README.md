@@ -66,12 +66,12 @@ Download the latest APK from the [Releases](../../releases) page and install it.
 Found a bug or have an idea? [Open an issue](../../issues). Submit your app log with bug issues: **Settings › Advanced ›
 Share logs**, right after the problem happens. It'll help my clankers squash those bugs, twin.
 
-Want to build PORTAL yourself, fork it or contribute? See [DEVELOPMENT.md](DEVELOPMENT.md).
+Want to build PORTAL yourself, fork it or contribute? See [DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ## License
 
 PORTAL is free software: you can redistribute it and/or modify it under the terms of the
 [GNU General Public License v3.0](LICENSE).
 
-Forks must use their own name and logo: see [Forks](DEVELOPMENT.md#forks). "Get it on Google Play" and other third-party badges belong
+Forks must use their own name and logo: see [Forks](docs/DEVELOPMENT.md#forks). "Get it on Google Play" and other third-party badges belong
 to their owners and follow their own usage rules.

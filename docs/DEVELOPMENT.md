@@ -1,6 +1,6 @@
 # Developing PORTAL
 
-Everything you need to build, fork or contribute to PORTAL. To just use the app, see the [README](README.md).
+Everything you need to build, fork or contribute to PORTAL. To just use the app, see the [README](../README.md).
 
 ## Building
 
@@ -40,7 +40,7 @@ Both are set in `app/build.gradle.kts` (`CATALOG_URL`, `API_URL`). See [PRIVACY.
 Forks are welcome under the GPL-3.0. To keep people from confusing a fork with the official app, a fork must:
 
 1. **Use its own name and logo.** "PORTAL" and the PORTAL logo identify the official app. You'll find the logo in
-   [`branding/`](branding/) as a starting point to change into your own.
+   [`branding/`](../branding/) as a starting point to change into your own.
 2. **Change the application ID** (`applicationId` in `app/build.gradle.kts`, currently `games.portallauncher.app`), so
    your build installs alongside the official one instead of clashing with it.
 3. **Sign with your own key.**
@@ -50,5 +50,5 @@ Ports database. If you change what the app sends, point `API_URL` at your own se
 
 ## Contributing
 
-Bug reports, ideas and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). For a security issue,
-please email **contact@androidports.games** instead of opening a public issue (see [SECURITY.md](SECURITY.md)).
+Bug reports, ideas and pull requests are welcome: see [CONTRIBUTING.md](../.github/CONTRIBUTING.md). For a security issue,
+please email **contact@androidports.games** instead of opening a public issue (see [SECURITY.md](../.github/SECURITY.md)).
